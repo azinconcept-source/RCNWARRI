@@ -1,0 +1,441 @@
+/* ==========================================================================
+   RCN Warri Give Page — Faithful clone of https://rcnwarri.org/paystack-give/
+   Strictly scoped under [data-page-namespace="give"]
+   ========================================================================== */
+
+[data-page-namespace="give"] {
+  --give-orange: #ef611a;
+  --give-blue: #3676c8;
+  --give-blue-hover: #3f51b5;
+  --give-red: #d14f42;
+  --give-surface: #ffffff;
+  --give-text: #31333b;
+  --give-muted: #666c75;
+  --give-border: rgba(0, 0, 0, 0.14);
+  --give-wp-border: #cccccc;
+  --give-input-bg: #ffffff;
+  --give-font-display: 'Montserrat', 'Source Sans 3', sans-serif;
+  --give-font-serif: 'Crimson Text', Georgia, serif;
+  --give-font-sans: 'Open Sans', 'Source Sans 3', Helvetica, Arial, sans-serif;
+
+  background-color: var(--give-surface);
+  color: var(--give-text);
+  font-family: var(--give-font-sans);
+}
+
+[data-theme="dark"] [data-page-namespace="give"] {
+  --give-surface: #0e1116;
+  --give-text: #eef1f5;
+  --give-muted: #a6b0bf;
+  --give-border: rgba(255, 255, 255, 0.18);
+  --give-wp-border: #333c4a;
+  --give-input-bg: #161b22;
+}
+
+/* 1. Hero Banner (.headline_outer) */
+[data-page-namespace="give"] .rcn-give-hero {
+  position: relative;
+  min-height: 310px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 120px 24px 56px;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+[data-page-namespace="give"] .rcn-give-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(16, 14, 12, 0.42);
+  pointer-events: none;
+}
+
+[data-page-namespace="give"] .rcn-give-hero__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+[data-page-namespace="give"] .rcn-give-hero h1 {
+  font-family: var(--give-font-display);
+  font-size: 42px;
+  line-height: 48px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 26px;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+}
+
+[data-page-namespace="give"] .rcn-give-breadcrumb {
+  font-family: var(--give-font-serif);
+  font-size: 16px;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.92);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+[data-page-namespace="give"] .rcn-give-breadcrumb a {
+  color: #ffffff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+[data-page-namespace="give"] .rcn-give-breadcrumb a:hover {
+  border-bottom-color: #ffffff;
+}
+
+/* 2. Main 2-Column Content (980px boxed container, 66.66% / 33.33%) */
+[data-page-namespace="give"] .rcn-give-main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 28px 20px 96px;
+}
+
+[data-page-namespace="give"] .rcn-give-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 36px;
+  align-items: start;
+}
+
+/* Left Column: Paystack Form */
+[data-page-namespace="give"] .rcn-give-left h1 {
+  font-family: var(--give-font-display);
+  font-size: 42px;
+  line-height: 48px;
+  font-weight: 700;
+  color: var(--give-orange);
+  margin: 0 0 26px;
+}
+
+[data-page-namespace="give"] .rcn-paystack-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+[data-page-namespace="give"] .rcn-paystack-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+[data-page-namespace="give"] .rcn-paystack-field label {
+  font-family: var(--give-font-sans);
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--give-text);
+}
+
+[data-page-namespace="give"] .rcn-paystack-req {
+  color: var(--give-red);
+  margin-left: 2px;
+}
+
+[data-page-namespace="give"] .rcn-paystack-field input,
+[data-page-namespace="give"] .rcn-paystack-field select {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  font-family: var(--give-font-sans);
+  font-size: 16px;
+  color: var(--give-text);
+  background: var(--give-input-bg);
+  border: 2px solid var(--give-border);
+  border-radius: 3px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+[data-page-namespace="give"] .rcn-paystack-field input:hover,
+[data-page-namespace="give"] .rcn-paystack-field select:hover,
+[data-page-namespace="give"] .rcn-paystack-field input:focus,
+[data-page-namespace="give"] .rcn-paystack-field select:focus {
+  border-color: var(--give-blue);
+}
+
+[data-page-namespace="give"] .rcn-paystack-note {
+  font-family: var(--give-font-serif);
+  font-size: 14px;
+  font-style: italic;
+  color: var(--give-muted);
+  margin: -4px 0 2px;
+}
+
+[data-page-namespace="give"] .rcn-paystack-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+[data-page-namespace="give"] .rcn-paystack-badge {
+  max-width: 260px;
+  height: auto;
+  display: block;
+}
+
+[data-theme="dark"] [data-page-namespace="give"] .rcn-paystack-badge {
+  background: #ffffff;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+[data-page-namespace="give"] .rcn-paystack-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+[data-page-namespace="give"] .rcn-paystack-btn {
+  height: 48px;
+  padding: 0 28px;
+  border: 0;
+  border-radius: 3px;
+  font-family: var(--give-font-sans);
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+[data-page-namespace="give"] .rcn-paystack-btn--primary {
+  background: var(--give-blue);
+}
+
+[data-page-namespace="give"] .rcn-paystack-btn--primary:hover {
+  background: var(--give-blue-hover);
+}
+
+[data-page-namespace="give"] .rcn-paystack-btn--secondary {
+  background: var(--give-blue);
+  opacity: 0.55;
+}
+
+[data-page-namespace="give"] .rcn-paystack-btn--secondary:hover {
+  opacity: 0.8;
+}
+
+/* Right Column: Offline Payments & WPForms Receipt Upload */
+[data-page-namespace="give"] .rcn-give-right {
+  padding-top: 100px;
+}
+
+[data-page-namespace="give"] .rcn-give-right h2 {
+  font-family: var(--give-font-display);
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 700;
+  color: var(--give-orange);
+  margin: 0 0 18px;
+}
+
+[data-page-namespace="give"] .rcn-give-right p {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--give-text);
+  margin: 0 0 16px;
+}
+
+[data-page-namespace="give"] .rcn-give-accounts {
+  list-style: none;
+  margin: 18px 0 24px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+[data-page-namespace="give"] .rcn-give-account-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--give-text);
+}
+
+[data-page-namespace="give"] .rcn-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid var(--give-wp-border);
+  border-radius: 3px;
+  background: transparent;
+  color: var(--give-muted);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+[data-page-namespace="give"] .rcn-copy-btn:hover {
+  border-color: var(--give-orange);
+  color: var(--give-orange);
+}
+
+[data-page-namespace="give"] .rcn-give-divider {
+  border: 0;
+  border-top: 1px solid rgba(128, 128, 128, 0.22);
+  margin: 28px 0;
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* WPForms Offline Receipt Form */
+[data-page-namespace="give"] .rcn-receipt-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+[data-page-namespace="give"] .rcn-receipt-field label {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--give-text);
+  margin-bottom: 6px;
+}
+
+[data-page-namespace="give"] .rcn-receipt-name-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+[data-page-namespace="give"] .rcn-receipt-sublabel {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--give-muted);
+  margin-top: 4px;
+}
+
+[data-page-namespace="give"] .rcn-receipt-field input[type="text"],
+[data-page-namespace="give"] .rcn-receipt-field input[type="number"],
+[data-page-namespace="give"] .rcn-receipt-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--give-wp-border);
+  border-radius: 2px;
+  background: var(--give-input-bg);
+  color: var(--give-text);
+  font-family: var(--give-font-sans);
+  font-size: 14px;
+  padding: 8px 10px;
+  outline: none;
+}
+
+[data-page-namespace="give"] .rcn-receipt-field input[type="text"],
+[data-page-namespace="give"] .rcn-receipt-field input[type="number"] {
+  height: 38px;
+}
+
+[data-page-namespace="give"] .rcn-receipt-field textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+[data-page-namespace="give"] .rcn-receipt-field input:focus,
+[data-page-namespace="give"] .rcn-receipt-field textarea:focus {
+  border-color: var(--give-blue);
+}
+
+[data-page-namespace="give"] .rcn-receipt-file {
+  font-size: 13px;
+  color: var(--give-text);
+  width: 100%;
+}
+
+[data-page-namespace="give"] .rcn-receipt-submit {
+  align-self: center;
+  background: #eeeeee;
+  border: 1px solid #dddddd;
+  color: #333333;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+[data-page-namespace="give"] .rcn-receipt-submit:hover {
+  background: #dddddd;
+}
+
+[data-theme="dark"] [data-page-namespace="give"] .rcn-receipt-submit {
+  background: #252c38;
+  border-color: #384252;
+  color: #eef1f5;
+}
+
+[data-page-namespace="give"] .rcn-give-feedback {
+  padding: 14px 16px;
+  border-left: 4px solid #2e8540;
+  background: rgba(46, 133, 64, 0.08);
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--give-text);
+}
+
+[data-page-namespace="give"] .rcn-give-feedback--error {
+  border-left-color: var(--give-red);
+  background: rgba(209, 79, 66, 0.08);
+}
+
+/* Responsive */
+@media (max-width: 860px) {
+  [data-page-namespace="give"] .rcn-give-columns {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  [data-page-namespace="give"] .rcn-give-right {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  [data-page-namespace="give"] .rcn-give-hero {
+    min-height: 240px;
+    padding: 96px 18px 40px;
+  }
+
+  [data-page-namespace="give"] .rcn-give-hero h1 {
+    font-size: 28px;
+    line-height: 35px;
+  }
+
+  [data-page-namespace="give"] .rcn-give-left h1 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  [data-page-namespace="give"] .rcn-paystack-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

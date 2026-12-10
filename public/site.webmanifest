@@ -1,0 +1,19 @@
+{
+  "name": "Remnant Christian Network Warri",
+  "short_name": "RCN Warri",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/shared/rcn-favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#11131a",
+  "background_color": "#11131a",
+  "display": "standalone"
+}

@@ -1,0 +1,79 @@
+/* ==========================================================================
+   Mariners Church Design System Tokens
+   Exact values extracted from marinerschurch.org stylesheet
+   Edit these tokens to customize typography, colors, spacing, and motion.
+   ========================================================================== */
+
+:root {
+  /* Brand Colors */
+  --mc-coral: #e46c63;
+  --mc-coral-hover: #e0574d;
+  --mc-teal: #39a1b1;
+  --mc-teal-hover: #45b5c6;
+  --mc-teal-light: #7bc7cf;
+  --mc-teal-soft: hsl(188, 51.3%, 65.9%);
+  --mc-blue-stories: #3364a0;
+  --mc-navy: #1a374f;
+  --mc-green-loop: #9ec73f;
+  --mc-green-hover: #8bb42e;
+  --mc-orange: #d99645;
+  --mc-slate-nav: #69757b;
+  --mc-slate-sub: hsl(200, 7.9%, 40.7%);
+
+  /* Neutrals */
+  --mc-white: #ffffff;
+  --mc-ice: #eff4f4;
+  --mc-gray-100: #f6f6f6;
+  --mc-gray-200: #e8e8e8;
+  --mc-gray-300: #dddddd;
+  --mc-gray-400: #cccccc;
+  --mc-gray-500: #999999;
+  --mc-gray-600: #888888;
+  --mc-gray-700: #666666;
+  --mc-gray-800: #333333;
+  --mc-charcoal: #222222;
+  --mc-footer-bar: #191919;
+  --mc-near-black: #111111;
+  --mc-black: #000000;
+
+  /* Typography */
+  --mc-font-serif: "Arno Pro", "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --mc-font-sans: "Gotham", "GothamBook", "Montserrat", -apple-system, BlinkMacSystemFont, sans-serif;
+  --mc-font-sans-medium: "GothamMedium", "Gotham", "Montserrat", sans-serif;
+
+  /* Layout & Containers */
+  --mc-container-wide: 1400px;
+  --mc-container-content: 1052px;
+  --mc-container-narrow: 768px;
+  --mc-header-height-mobile: 68px;
+  --mc-header-height-desktop: 110px;
+  --mc-header-height-scrolled: 80px;
+
+  /* Radii & Shadows */
+  --mc-radius-btn: 3px;
+  --mc-radius-dropdown: 4px;
+  --mc-radius-card: 15px;
+  --mc-radius-pill: 999px;
+  --mc-shadow-dropdown: 0 5px 20px 0 rgba(0, 0, 0, 0.2);
+  --mc-shadow-card: 0 12px 32px rgba(0, 0, 0, 0.12);
+
+  /* Motion & Animation Controls */
+  --mc-ease-default: ease;
+  --mc-ease-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --mc-duration-fast: 0.2s;
+  --mc-duration-base: 0.35s;
+  --mc-duration-slow: 0.5s;
+  --mc-aos-duration: 0.7s;
+  --mc-hero-kenburns-duration: 15s;
+  --mc-hero-slide-interval: 6500ms;
+  --mc-weekend-slide-interval: 6000ms;
+  --mc-loop-slide-interval: 5500ms;
+
+  /* Z-index layers */
+  --mc-z-base: 1;
+  --mc-z-subnav: 10;
+  --mc-z-cookie: 50;
+  --mc-z-header: 99;
+  --mc-z-meganav: 100;
+  --mc-z-modal: 100000;
+}

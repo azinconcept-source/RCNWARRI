@@ -1,0 +1,1456 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-09T08:12:00.952Z",
+  "settings": {
+    "siteName": "RCNWARRI",
+    "shareTitle": "RCNWARRI - \"Striving towards the rebirth of Apostolic Christianity, restore the prayer commission of the church\" Matthew 21:13",
+    "shareDescription": "Remnant Christian Network Warri (RCNWARRI) - \"Striving towards the rebirth of Apostolic Christianity, restore the prayer commission of the church\" Matthew 21:13",
+    "shareImage": "/assets/shared/rcn-logo-dark.png",
+    "logoLight": "/assets/shared/rcn-logo-light.png",
+    "logoDark": "/assets/shared/rcn-logo-dark.png",
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/rcnwarri/",
+      "facebook": "https://web.facebook.com/rcnwarri",
+      "youtube": "https://www.youtube.com/@RCNWarri",
+      "spotify": "https://open.spotify.com/show/26DFzV4935wfMjTPkWmkOt"
+    },
+    "footerNewsletterText": "Sign up to stay in the loop with services, conclaves, and prayer watches at RCN Warri.",
+    "footerNewsletterCtaLabel": "Receive The Weekly",
+    "footerNewsletterCtaTo": "/the-weekly/",
+    "footerCopyright": "© 2026 REMNANT CHRISTIAN NETWORK WARRI. ALL RIGHTS RESERVED.",
+    "adminPasscode": "rcnwarri2026"
+  },
+  "imageSlots": {
+    "logoLight": "/assets/shared/rcn-logo-light.png",
+    "logoDark": "/assets/shared/rcn-logo-dark.png",
+    "shareImage": "/assets/shared/rcn-logo-dark.png",
+    "giveBannerDesktop": "/assets/home/home-3.jpg",
+    "giveBannerMobile": "/assets/home/home-4.png",
+    "featuredProgramBanner": "/assets/home/home-5.png",
+    "aboutHero": "/assets/about/who-we-are-hero.jpg",
+    "messagesHero": "/assets/messages/message-banner.jpg",
+    "campusMap": "/assets/shared/shared-7.jpg"
+  },
+  "customMedia": [],
+  "pages": [
+    {
+      "id": "page-home",
+      "slug": "",
+      "type": "core",
+      "status": "published",
+      "kicker": "Homepage",
+      "title": "Remnant Christian Network Warri",
+      "subtitle": "Striving towards the rebirth of Apostolic Christianity, restore the prayer commission of the church — Matthew 21:13",
+      "heroImage": "/assets/hero/hero-home-1.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Control every section, carousel, announcement, and post shown on the homepage from Website Admin."
+      ],
+      "seoTitle": "RCNWARRI - \"Striving towards the rebirth of Apostolic Christianity, restore the prayer commission of the church\" Matthew 21:13",
+      "seoDescription": "Remnant Christian Network Warri (RCNWARRI) - \"Striving towards the rebirth of Apostolic Christianity, restore the prayer commission of the church\" Matthew 21:13",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-about",
+      "slug": "about-rcn-warri",
+      "type": "core",
+      "status": "published",
+      "kicker": "Who We Are",
+      "title": "About RCN Warri",
+      "subtitle": "Our mandate, marching orders, culture, pastoral team, and core values.",
+      "heroImage": "/assets/about/who-we-are-hero.jpg",
+      "body": [
+        "Remnant Christian Network Warri is committed to the rebirth of Apostolic Christianity and restoring the prayer commission of the Church."
+      ],
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-visit",
+      "slug": "visit",
+      "type": "core",
+      "status": "published",
+      "kicker": "Locate Us",
+      "title": "Plan a Visit & Prayer Hubs",
+      "subtitle": "Join us at The Refinery, Warri or connect with a Prayer Hub across Delta State.",
+      "heroImage": "/assets/events/event-1.jpg",
+      "body": [
+        "Gather with us weekly at The Refinery, by Okpaka Junction, off DSC Expressway, Warri, or connect with our Prayer Hubs in Sapele, Jeddo, Oghara, and DELSU Abraka."
+      ],
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-messages",
+      "slug": "messages",
+      "type": "core",
+      "status": "published",
+      "kicker": "Word Ministry",
+      "title": "Messages & Sermon Series",
+      "subtitle": "Audio messages, video teachings, YouTube archives, and live Mixlr broadcasts.",
+      "heroImage": "/assets/messages/message-banner.jpg",
+      "body": [
+        "Access apostolic teachings, Bible studies, and prophetic messages from Evang. Kesiena Esiri and ministers of RCN Warri."
+      ],
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-testimonies",
+      "slug": "testimonies",
+      "type": "core",
+      "status": "published",
+      "kicker": "Our Testimonies",
+      "title": "Our Testimonies",
+      "subtitle": "Real testimonies of believers at Remnant Christian Network Warri encountering the hope, grace, and transforming power of Jesus.",
+      "heroImage": "/assets/home/home-18.jpg",
+      "body": [
+        "Read and watch inspiring testimonies of healing, salvation, transformation, and answered prayer from across our church family."
+      ],
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-posts",
+      "slug": "posts",
+      "type": "core",
+      "status": "published",
+      "kicker": "RCN Warri Journal",
+      "title": "Posts & Ministry Updates",
+      "subtitle": "Latest news, apostolic reflections, outreach reports, and prayer bulletins.",
+      "heroImage": "/assets/about/prayer-banner.jpg",
+      "body": [
+        "Stay informed with official articles, teaching recaps, and ministry updates published by the RCN Warri team."
+      ],
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-give",
+      "slug": "give",
+      "type": "core",
+      "status": "published",
+      "kicker": "Generosity & Kingdom Partnership",
+      "title": "Give Online",
+      "subtitle": "Tithes, offerings, general donations, and Kingdom partnership support.",
+      "heroImage": "/assets/home/home-3.jpg",
+      "body": [
+        "Partner with God’s work through Remnant Christian Network Warri as we advance intercession, evangelism, and discipleship."
+      ],
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-watch-live",
+      "slug": "watch-live",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Live Service • RCN Warri",
+      "title": "Watch Live",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-listen-live",
+      "slug": "listen-live",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Live Service • RCN Warri",
+      "title": "Listen Live",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-service-schedule",
+      "slug": "service-schedule",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Live Service • RCN Warri",
+      "title": "Service Schedule",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-establish-a-prayer-hub",
+      "slug": "establish-a-prayer-hub",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Locate Us • Prayer Hubs",
+      "title": "Establish a Prayer Hub",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-sundays-bible-study",
+      "slug": "sundays-bible-study",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Weekly Gathering • The Refinery",
+      "title": "Sundays - Bible Study",
+      "subtitle": "Every Sunday at 3:00 PM at The Refinery, Okpaka Junction, Warri.",
+      "heroImage": "/assets/about/bible-study.jpg",
+      "body": [
+        "Deep apostolic Scripture exposition and Spirit-filled fellowship designed to build rooted, mature believers in Warri."
+      ],
+      "ctaLabel": "Get Directions",
+      "ctaTo": "/visit/#the-refinery",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-wednesday-territorial-warfare",
+      "slug": "wednesday-territorial-warfare",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Weekly Gathering • Intercession",
+      "title": "Wednesday - Territorial Warfare",
+      "subtitle": "Every Wednesday at 4:00 PM at The Refinery, Warri.",
+      "heroImage": "/assets/about/territorial-warfare.jpg",
+      "body": [
+        "Corporate prophetic intercession and spiritual warfare contending for Warri, Delta State, and the nations."
+      ],
+      "ctaLabel": "Join Us This Wednesday",
+      "ctaTo": "/visit/#the-refinery",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-150-days-night-prayers",
+      "slug": "150-days-night-prayers",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Ongoing Program • Intercession",
+      "title": "150 Days Night Prayers",
+      "subtitle": "Consecrated nightly watches of intercession, travailing prayer, and spiritual alignment for Warri and the nations.",
+      "heroImage": "/assets/events/event-5.jpg",
+      "body": [
+        "Stand in the gap with intercessors across Warri and our Prayer Hubs as we contend in nightly prayer for revival, spiritual awakening, and kingdom advancement.",
+        "Participate onsite at The Refinery, via any RCN Warri Prayer Hub, or join the live audio broadcast."
+      ],
+      "ctaLabel": "Locate a Prayer Hub",
+      "ctaTo": "/visit/#prayer-hubs",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-10-hours-of-prayers",
+      "slug": "10-hours-of-prayers",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Ongoing Program • Corporate Prayer",
+      "title": "10 Hours of Prayers",
+      "subtitle": "An extended corporate prayer and worship convocation built around sustained intercession and prophetic ministry.",
+      "heroImage": "/assets/about/ten-hours-prayer.jpg",
+      "body": [
+        "Set aside ten uninterrupted hours in God’s presence for intense worship, praying in the Spirit, Word ministry, and corporate travailing alongside believers from across Delta State."
+      ],
+      "ctaLabel": "Plan Your Visit",
+      "ctaTo": "/visit/#the-refinery",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-conclave",
+      "slug": "conclave",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Yearly Convocation • RCN Warri",
+      "title": "Warri Conclave",
+      "subtitle": "Our annual apostolic gathering of sound doctrine, prophetic worship, leadership equipping, and fresh impartation.",
+      "heroImage": "/assets/about/conclave.jpg",
+      "body": [
+        "Warri Conclave is Remnant Christian Network Warri’s annual flagship convocation drawing believers, ministers, and intercessors from across Delta State and beyond.",
+        "Join us at The Refinery, Okpaka Junction, Warri for morning equipping sessions, deep Word ministry, and evening revival encounters."
+      ],
+      "ctaLabel": "Plan Your Visit",
+      "ctaTo": "/visit/#the-refinery",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-warri-city-crusade",
+      "slug": "warri-city-crusade",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Yearly Outreach • Evangelism",
+      "title": "Warri City Crusade",
+      "subtitle": "City-wide evangelistic outreaches taking the power of the Gospel across Warri and Delta State.",
+      "heroImage": "/assets/about/crusade.jpg",
+      "body": [
+        "Partner with us as we proclaim the Gospel with signs, wonders, healing, deliverance, and thorough follow-up discipleship."
+      ],
+      "ctaLabel": "Volunteer & Connect",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-campus-invasions",
+      "slug": "campus-invasions",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Yearly Outreach • Tertiary Campuses",
+      "title": "Campus Invasions",
+      "subtitle": "Igniting revival, sound doctrine, and prayer altars across universities and polytechnics.",
+      "heroImage": "/assets/about/campus-invasion.jpg",
+      "body": [
+        "Reaching students across DELSU Abraka, FUPRE, PTI, and campuses throughout Delta State with the transforming power of Christ."
+      ],
+      "ctaLabel": "Connect with Campus Ministry",
+      "ctaTo": "/visit/#delsu-abraka-prayer-hub",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-minister-profiles",
+      "slug": "minister-profiles",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Pastoral Team • RCN Warri",
+      "title": "Minister Profiles",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-leadership-ministry",
+      "slug": "leadership-ministry",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Pastoral Team • RCN Warri",
+      "title": "Leadership & Ministry",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-about-winepress",
+      "slug": "about-winepress",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Winepress • RCN Warri",
+      "title": "About Winepress",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-school-of-discipleship",
+      "slug": "school-of-discipleship",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Winepress • RCN Warri",
+      "title": "School of Discipleship",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-winepress-activities",
+      "slug": "winepress-activities",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Winepress • RCN Warri",
+      "title": "Activities",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-winepress-gallery",
+      "slug": "winepress-gallery",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Winepress • RCN Warri",
+      "title": "Gallery",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-winepress-guidelines",
+      "slug": "winepress-guidelines",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Winepress • RCN Warri",
+      "title": "Guidelines",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-winepress-basic-class",
+      "slug": "winepress-basic-class",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Winepress • RCN Warri",
+      "title": "Basic Class",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-winepress-advanced-class",
+      "slug": "winepress-advanced-class",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Winepress • RCN Warri",
+      "title": "Advanced Class",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-winepress-testimonials",
+      "slug": "winepress-testimonials",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Winepress • RCN Warri",
+      "title": "Testimonials",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-winepress-registration",
+      "slug": "winepress-registration",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Winepress • School of Discipleship",
+      "title": "Winepress Registration",
+      "subtitle": "Enroll in Basic or Advanced Class at Winepress School of Discipleship.",
+      "heroImage": "/assets/events/event-winepress.jpg",
+      "body": [
+        "Winepress School of Discipleship is RCN Warri’s structured training ground for establishing believers in sound apostolic doctrine, prayer, spiritual disciplines, and practical ministry."
+      ],
+      "ctaLabel": "Explore Winepress",
+      "ctaTo": "/about-winepress/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-contact-winepress",
+      "slug": "contact-winepress",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Winepress • RCN Warri",
+      "title": "Contact Winepress",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-partner-with-us",
+      "slug": "partner-with-us",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Kingdom Partnership • RKS",
+      "title": "Partner With Us",
+      "subtitle": "Stand with Remnant Christian Network Warri to advance apostolic missions, crusades, and discipleship.",
+      "heroImage": "/assets/home/home-3.jpg",
+      "body": [
+        "Through Remnant Kingdom Stewards (RKS), partners sow consistently into city crusades, campus invasions, media broadcasts, and equipping schools."
+      ],
+      "ctaLabel": "Give Online",
+      "ctaTo": "/give/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-about-rks",
+      "slug": "about-rks",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Partnership • RCN Warri",
+      "title": "About RKS",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-rks-mission-vision",
+      "slug": "rks-mission-vision",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Partnership • RCN Warri",
+      "title": "RKS Mission & Vision",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-rks-objectives",
+      "slug": "rks-objectives",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Partnership • RCN Warri",
+      "title": "RKS Objectives",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-rks-committee",
+      "slug": "rks-committee",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Partnership • RCN Warri",
+      "title": "RKS Committee",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-partnership-commitment",
+      "slug": "partnership-commitment",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Partnership • RCN Warri",
+      "title": "Partnership Commitment",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-partnership-registration",
+      "slug": "partnership-registration",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Partnership • RCN Warri",
+      "title": "Partnership Registration",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-make-partnership-payment",
+      "slug": "make-partnership-payment",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Partnership • RCN Warri",
+      "title": "Make Partnership Payment",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-submit-payment-receipt",
+      "slug": "submit-payment-receipt",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Partnership • RCN Warri",
+      "title": "Submit Payment Receipt",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-general-donations",
+      "slug": "general-donations",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Give • RCN Warri",
+      "title": "General Donations",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-special-giving",
+      "slug": "special-giving",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Give • RCN Warri",
+      "title": "Special Giving",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-giving-testimonies",
+      "slug": "giving-testimonies",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Give • RCN Warri",
+      "title": "Giving Testimonies",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-giving-payment-information",
+      "slug": "giving-payment-information",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Give • RCN Warri",
+      "title": "Giving & Payment Information",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-send-an-enquiry",
+      "slug": "send-an-enquiry",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Contact Us • RCN Warri",
+      "title": "Send an Enquiry",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-prayer-requests",
+      "slug": "prayer-requests",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Contact Us • RCN Warri",
+      "title": "Prayer Requests",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "page-min-counselling",
+      "slug": "counselling",
+      "type": "ministry",
+      "status": "published",
+      "kicker": "Contact Us • RCN Warri",
+      "title": "Counselling",
+      "subtitle": "Raising believers into spiritual maturity, restoring lives through the Gospel, and reviving passion for Christ at RCN Warri.",
+      "heroImage": "/assets/home/home-29.jpg",
+      "body": [
+        "Welcome to Remnant Christian Network Warri. Explore our gatherings, discipleship schools, prayer hubs, and kingdom partnerships as we walk together in truth, prayer, and spiritual renewal."
+      ],
+      "ctaLabel": "Contact RCN Warri",
+      "ctaTo": "/contact-us/",
+      "showConnectForm": true,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    }
+  ],
+  "posts": {
+    "testimonies": [
+      {
+        "id": "testimony-1",
+        "slug": "lauries-story-hope-transformation-through-jesus",
+        "kicker": "Laurie’s Story | Hope & Transformation through Jesus",
+        "quote": "“Today, I wake up in prayer. I know I have something bigger than me that I can lean on and rely on.”…",
+        "fullText": "After walking through seasons of deep uncertainty and grief, Laurie stepped into Mariners Church looking for hope. Through Rooted and the faithful prayers of her Life Group, she discovered a living relationship with Jesus that reshaped her mornings, her family, and her outlook on life.",
+        "duration": "03:42",
+        "congregation": "The Refinery, Warri",
+        "image": "/assets/home/home-18.jpg",
+        "status": "published",
+        "featured": true,
+        "publishedAt": "2026-12-06"
+      },
+      {
+        "id": "testimony-2",
+        "slug": "shirleys-story-following-gods-calling",
+        "kicker": "Shirley’s Story | Following God’s Calling",
+        "quote": "“In the midst of serving there, that feeling in my heart, that deadness in my heart that I was going through—I feel…",
+        "fullText": "When Shirley felt spiritually dry and disconnected, a simple invitation to serve alongside outreach volunteers sparked unexpected renewal. As she poured out love for her neighbors, God restored joy and purpose to her own heart.",
+        "duration": "03:18",
+        "congregation": "Huntington Beach",
+        "image": "/assets/home/home-19.jpg",
+        "status": "published",
+        "featured": false,
+        "publishedAt": "2026-12-06"
+      },
+      {
+        "id": "testimony-3",
+        "slug": "marks-story-finding-peace-in-jesus",
+        "kicker": "Mark’s Story | Finding Peace in Jesus",
+        "quote": "“In my old life, there was no peace. In my new life, there is—He gives me grace each and every day.” Mark…",
+        "fullText": "Mark carried years of regret and restlessness before connecting with Care & Recovery and a brotherhood of men at Mariners. Today, surrounded by grace and accountability, he testifies to the daily peace found in Christ.",
+        "duration": "04:05",
+        "congregation": "Anaheim",
+        "image": "/assets/home/home-20.jpg",
+        "status": "published",
+        "featured": false,
+        "publishedAt": "2026-12-06"
+      },
+      {
+        "id": "testimony-4",
+        "slug": "ferny-omars-story",
+        "kicker": "Ferny & Omar’s Story | Finding Home & Purpose",
+        "quote": "Ferny and Omar both put their trust in Jesus while attending a church together in Orange County. After their church closed its…",
+        "fullText": "After their longtime church closed its doors, Ferny and Omar prayed for a place where they could grow and serve together. At Mariners, they found a welcoming community and stepped into hosting neighbors right in their living room.",
+        "duration": "03:54",
+        "congregation": "Santa Ana",
+        "image": "/assets/home/home-21.jpg",
+        "status": "published",
+        "featured": false,
+        "publishedAt": "2026-12-06"
+      }
+    ],
+    "articles": [
+      {
+        "id": "post-150-days-prayer",
+        "slug": "150-days-night-prayers-watch-guide",
+        "title": "150 Days Night Prayers: Standing the Watch Over Warri",
+        "category": "Prayer Bulletin",
+        "author": "RCN Warri Editorial Team",
+        "excerpt": "How our church family and Prayer Hubs are uniting in consecrated nightly intercession to restore the prayer commission of the church.",
+        "content": [
+          "Across Warri and our Prayer Hubs in Sapele, Jeddo, Oghara, and DELSU Abraka, believers are gathering night after night in consecration and travailing prayer.",
+          "Rooted in Matthew 21:13 — \"My house shall be called a house of prayer\" — the 150 Days Night Prayers watch calls every son and daughter of the kingdom to contend for spiritual awakening, doctrinal purity, and territorial transformation.",
+          "Join onsite at The Refinery, connect with a neighborhood Prayer Hub, or tune in via our live audio broadcast."
+        ],
+        "coverImage": "/assets/events/event-5.jpg",
+        "status": "published",
+        "featured": true,
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "post-winepress-admissions",
+        "slug": "winepress-school-of-discipleship-enrollment",
+        "title": "Winepress School of Discipleship: Preparing Rooted Believers",
+        "category": "Ministry Update",
+        "author": "Winepress Directorate",
+        "excerpt": "Enrollment is open for Basic and Advanced Classes focused on apostolic doctrine, spiritual disciplines, and practical ministry.",
+        "content": [
+          "Winepress School of Discipleship exists to ground believers in the foundational truths of Scripture and cultivate disciplined, Spirit-led Christian living.",
+          "Students progress through structured teaching modules, interactive prayer labs, and mentored ministry service at The Refinery, Warri."
+        ],
+        "coverImage": "/assets/events/event-winepress.jpg",
+        "status": "published",
+        "featured": false,
+        "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "post-warri-conclave-prep",
+        "slug": "preparing-for-warri-conclave",
+        "title": "Preparing Your Heart for Warri Conclave",
+        "category": "Apostolic Teaching",
+        "author": "Pastoral Team • RCN Warri",
+        "excerpt": "Three practical ways to consecrate your schedule and heart ahead of our annual apostolic convocation at The Refinery.",
+        "content": [
+          "Every year, Warri Conclave marks a defining spiritual milestone for believers, campus fellows, and intercessors across Delta State.",
+          "Set aside dedicated time in the Word and fasting, invite friends and family, and arrive expectant for fresh impartation and clarity of assignment."
+        ],
+        "coverImage": "/assets/about/conclave.jpg",
+        "status": "published",
+        "featured": false,
+        "publishedAt": "2026-12-02"
+      }
+    ],
+    "socialPosts": [
+      {
+        "id": "ig-1",
+        "area": "one",
+        "image": "/assets/home/home-22.webp",
+        "href": "https://www.instagram.com/reel/DgiHHVuT7-S/",
+        "type": "video",
+        "caption": "Weekend invitation from Pastor Eric Geiger",
+        "visible": true
+      },
+      {
+        "id": "ig-2",
+        "area": "two",
+        "image": "/assets/home/home-23.webp",
+        "href": "https://www.instagram.com/p/DgdzRBdGE4x/",
+        "type": "carousel",
+        "caption": "Merry & Bright — Sun, Dec 6",
+        "visible": true
+      },
+      {
+        "id": "ig-3",
+        "area": "three",
+        "image": "/assets/home/home-24.webp",
+        "href": "https://www.instagram.com/p/Dgdx-0QjzCg/",
+        "type": "carousel",
+        "caption": "Tree Lighting Saturday Dec 5 at Irvine",
+        "visible": true
+      },
+      {
+        "id": "ig-4",
+        "area": "four",
+        "image": "/assets/home/home-25.webp",
+        "href": "https://www.instagram.com/reel/DgbM0-AATLJ/",
+        "type": "video",
+        "caption": "Giving Tuesday — Seeking the good of our cities",
+        "visible": true
+      },
+      {
+        "id": "ig-5",
+        "area": "five",
+        "image": "/assets/home/home-26.webp",
+        "href": "https://www.instagram.com/p/Dga4vKbklgL/",
+        "type": "carousel",
+        "caption": "Shocking Christmas Series begins Dec 3, 5 & 6",
+        "visible": true
+      },
+      {
+        "id": "ig-6",
+        "area": "six",
+        "image": "/assets/home/home-27.webp",
+        "href": "https://www.instagram.com/p/DgNhAS-G4PR/",
+        "type": "carousel",
+        "caption": "Moments from weekend worship across Southern California",
+        "visible": true
+      },
+      {
+        "id": "ig-7",
+        "area": "seven",
+        "image": "/assets/home/home-28.webp",
+        "href": "https://www.instagram.com/reel/DgJEJTNB3dQ/",
+        "type": "video",
+        "caption": "Highlights from Mariners Church",
+        "visible": true
+      }
+    ]
+  },
+  "announcements": {
+    "banner": {
+      "enabled": false,
+      "badge": "LIVE NOTICE",
+      "message": "Sunday Bible Study (3:00 PM) & Wednesday Territorial Warfare (4:00 PM) at The Refinery, Warri.",
+      "ctaLabel": "Plan Your Visit",
+      "ctaTo": "/visit/#the-refinery",
+      "theme": "teal",
+      "dismissible": true
+    },
+    "popup": {
+      "enabled": false,
+      "eyebrow": "REMNANT CHRISTIAN NETWORK WARRI",
+      "title": "WARRI CONCLAVE",
+      "subtitle": "AT THE REFINERY, WARRI",
+      "dates": "ANNUAL APOSTOLIC CONVOCATION",
+      "ctaLabel": "LEARN MORE",
+      "ctaTo": "/conclave/",
+      "caption": "JOIN US FOR SOUND DOCTRINE, PROPHETIC WORSHIP & IMPARTATION",
+      "image": "",
+      "showOncePerSession": true
+    },
+    "items": [
+      {
+        "id": "ann-weekly-refinery",
+        "title": "Weekly Services at The Refinery",
+        "category": "Service Notice",
+        "dateLabel": "Sundays 3:00 PM • Wednesdays 4:00 PM",
+        "location": "The Refinery, Okpaka Junction, Warri",
+        "summary": "Join us every Sunday for Community Bible Study and every Wednesday for Territorial Warfare & Corporate Intercession.",
+        "ctaLabel": "Get Directions",
+        "ctaTo": "/visit/#the-refinery",
+        "pinned": true,
+        "status": "published",
+        "createdAt": "2026-12-08"
+      },
+      {
+        "id": "ann-150-days",
+        "title": "150 Days Night Prayers Ongoing",
+        "category": "Prayer Alert",
+        "dateLabel": "Nightly Prayer Watches",
+        "location": "The Refinery, Prayer Hubs & Live Audio",
+        "summary": "Consecrated nightly watches of intercession and travailing prayer contending for revival across Warri and the nations.",
+        "ctaLabel": "Join Night Prayers",
+        "ctaTo": "/150-days-night-prayers/",
+        "pinned": true,
+        "status": "published",
+        "createdAt": "2026-12-07"
+      },
+      {
+        "id": "ann-winepress",
+        "title": "Winepress School of Discipleship Open",
+        "category": "Special Program",
+        "dateLabel": "Basic & Advanced Tracks",
+        "location": "The Refinery Auditorium, Warri",
+        "summary": "Register for the upcoming cohort of Winepress to be rooted in sound apostolic doctrine and practical ministry.",
+        "ctaLabel": "Register Now",
+        "ctaTo": "/winepress-registration/",
+        "pinned": false,
+        "status": "published",
+        "createdAt": "2026-12-06"
+      }
+    ]
+  },
+  "carousels": {
+    "heroIntervalMs": 6500,
+    "heroSlides": [
+      {
+        "id": "slide-1",
+        "pillar": "RAISE",
+        "headline": "Raising believers into spiritual maturity and purpose.",
+        "alt": "Worship gathering raising believers into spiritual maturity and purpose",
+        "visible": true
+      },
+      {
+        "id": "slide-2",
+        "pillar": "RESTORE",
+        "headline": "Restoring lives through the transforming power of the Gospel.",
+        "alt": "Baptism celebration restoring lives through the transforming power of the Gospel",
+        "visible": true
+      },
+      {
+        "id": "slide-3",
+        "pillar": "REVIVE",
+        "headline": "Reviving spiritual passion and devotion.",
+        "alt": "Church community gathered in worship reviving spiritual passion and devotion",
+        "visible": true
+      },
+      {
+        "id": "slide-4",
+        "pillar": "RENEW",
+        "headline": "Renewing minds, communities and generations.",
+        "alt": "Generations worshipping together, renewing minds and communities",
+        "visible": true
+      }
+    ],
+    "heroBackgrounds": [
+      {
+        "id": "hero-bg-1",
+        "image": "/assets/hero/hero-home-1.jpg",
+        "alt": "Worship gathering illuminated by warm golden stage lights",
+        "visible": true
+      },
+      {
+        "id": "hero-bg-2",
+        "image": "/assets/hero/hero-home-2.jpg",
+        "alt": "Congregation and balcony lifting hands together in worship and prayer",
+        "visible": true
+      },
+      {
+        "id": "hero-bg-3",
+        "image": "/assets/hero/hero-home-3.jpg",
+        "alt": "Full church sanctuary gathered together in teaching and fellowship",
+        "visible": true
+      },
+      {
+        "id": "hero-bg-5",
+        "image": "/assets/hero/hero-home-5.jpg",
+        "alt": "Choir and congregation praising together under vibrant stage beams",
+        "visible": true
+      },
+      {
+        "id": "hero-bg-6",
+        "image": "/assets/hero/hero-home-6.jpg",
+        "alt": "Joyful worship celebration with choir on stage and packed sanctuary",
+        "visible": true
+      },
+      {
+        "id": "hero-bg-7",
+        "image": "/assets/hero/hero-home-7.jpg",
+        "alt": "Worshippers celebrating in praise near the front of the sanctuary",
+        "visible": true
+      }
+    ],
+    "homeProgramsAutoSlide": true,
+    "homeProgramsIntervalMs": 4200,
+    "homePrograms": [
+      {
+        "id": "refinery-weekly-services",
+        "imageSrc": "/assets/events/event-weekly.jpg",
+        "title": "Weekly Gatherings at The Refinery",
+        "description": "Sunday Bible Study at 3:00 PM and Wednesday Territorial Warfare at 4:00 PM at The Refinery, Warri.",
+        "summary": "Join the Remnant Christian Network Warri family every week for deep apostolic Bible study, fervent intercession, and life-transforming worship at our permanent site.",
+        "details": [
+          "Sundays: 3:00 PM — Community Bible Study",
+          "Wednesdays: 4:00 PM — Territorial Warfare & Prayer",
+          "Location: The Refinery, Okpaka Junction, off DSC Expressway, Warri"
+        ],
+        "ctaLabel": "Plan Your Visit",
+        "ctaTo": "/visit/#the-refinery",
+        "visible": true
+      },
+      {
+        "id": "150-days-night-prayers",
+        "imageSrc": "/assets/events/event-5.jpg",
+        "title": "150 Days Night Prayers",
+        "description": "Consecrated nightly watches of intercession, travailing prayer, and spiritual alignment for Warri and the nations.",
+        "summary": "Stand in the gap with intercessors across Warri and our Prayer Hubs as we contend in nightly prayer for revival, spiritual awakening, and kingdom advancement.",
+        "details": [
+          "Schedule: Ongoing Nightly Prayer Watches",
+          "Focus: Revival, Intercession & Spiritual Alignment",
+          "Participation: The Refinery, Prayer Hubs & Live Audio Stream"
+        ],
+        "ctaLabel": "Join Night Prayers",
+        "ctaTo": "/150-days-night-prayers/",
+        "visible": true
+      },
+      {
+        "id": "10-hours-of-prayers",
+        "imageSrc": "/assets/events/event-4.jpg",
+        "title": "10 Hours of Prayers",
+        "description": "An extended corporate prayer and worship convocation built around sustained intercession and prophetic ministry.",
+        "summary": "Set aside ten uninterrupted hours in God’s presence for intense worship, tongues, Word ministry, and corporate travailing alongside believers from across Delta State.",
+        "details": [
+          "Format: 10 Continuous Hours of Corporate Prayer & Worship",
+          "Location: The Refinery Auditorium, Okpaka, Warri",
+          "Open To: All believers, intercessors, and Prayer Hub members"
+        ],
+        "ctaLabel": "View Programme Details",
+        "ctaTo": "/10-hours-of-prayers/",
+        "visible": true
+      },
+      {
+        "id": "warri-conclave",
+        "imageSrc": "/assets/events/event-3.jpg",
+        "title": "Warri Conclave",
+        "description": "Our annual apostolic gathering of sound doctrine, prophetic worship, leadership equipping, and fresh impartation.",
+        "summary": "Experience multiple days of transformative teaching, heartfelt worship, and Spirit-led ministry designed to raise mature believers and ignite territorial revival.",
+        "details": [
+          "Frequency: Annual Multi-Day Apostolic Convocation",
+          "Location: The Refinery, Okpaka Junction, Warri, Delta State",
+          "Highlights: Morning Equipping Sessions & Evening Revival Meetings"
+        ],
+        "ctaLabel": "Explore Conclave",
+        "ctaTo": "/conclave/",
+        "visible": true
+      },
+      {
+        "id": "warri-city-crusade",
+        "imageSrc": "/assets/events/event-2.jpg",
+        "title": "Warri City Crusade & Campus Invasions",
+        "description": "City-wide evangelistic outreaches and campus revivals taking the power of the Gospel across Warri and Delta State.",
+        "summary": "Partner with us as we take the Gospel beyond our auditorium walls into streets, neighborhoods, and tertiary campuses across Warri, Sapele, Oghara, and Abraka.",
+        "details": [
+          "Reach: Warri City, Sapele, Jeddo, Oghara & DELSU Abraka",
+          "Ministry: Evangelism, Healing, Deliverance & Follow-Up Discipleship",
+          "Get Involved: Volunteer with Outreach or Join a Local Prayer Hub"
+        ],
+        "ctaLabel": "Get Involved",
+        "ctaTo": "/warri-city-crusade/",
+        "visible": true
+      }
+    ],
+    "upcomingFeaturedCard": {
+      "enabled": true,
+      "tabNumber": "01",
+      "title": "Shocking Christmas",
+      "tabMeta": "Series • Dec 3, 5 & 6 →",
+      "image": "/assets/home/home-5.png",
+      "alt": "Shocking Christmas — Series Begins Dec 3, 5 & 6 — Learn More",
+      "to": "/series/shocking-christmas/"
+    },
+    "upcomingPrograms": [
+      {
+        "id": "warri-conclave-stack",
+        "badge": "Upcoming Program • Annual Convocation",
+        "title": "Warri Conclave",
+        "subtitle": "Apostolic Word, Prophetic Worship & Impartation",
+        "meta": "The Refinery • Okpaka Junction, Warri, Delta State",
+        "ctaLabel": "",
+        "to": "/conclave/",
+        "image": "/assets/hero/hero-home-5.jpg",
+        "alt": "Warri Conclave worship gathering with choir and stage lighting at The Refinery",
+        "visible": true
+      },
+      {
+        "id": "ten-hours-prayer-stack",
+        "badge": "Upcoming Program • Corporate Intercession",
+        "title": "10 Hours of Prayers",
+        "subtitle": "Sustained Corporate Intercession, Worship & Spiritual Alignment",
+        "meta": "The Refinery Auditorium • Open to All Believers & Prayer Hubs",
+        "ctaLabel": "Join Us",
+        "to": "/10-hours-of-prayers/",
+        "image": "/assets/hero/hero-home-2.jpg",
+        "alt": "Full sanctuary and balcony with hands raised in prayer at RCN Warri",
+        "visible": true
+      }
+    ],
+    "books": [
+      {
+        "id": "organized-religion",
+        "title": "Organized Religion",
+        "meta": "Published 2016 • Evang. Kesiena Esiri",
+        "description": "A candid examination of the systems believers build around God — and how structure can either carry or smother the life of the Spirit.",
+        "buyUrl": "https://kesienaesiri.org/books",
+        "image": "/assets/books/organized-religion.jpg",
+        "alt": "Organized Religion book cover by Kesiena Henry Esiri, Jr",
+        "visible": true
+      },
+      {
+        "id": "naked-flesh",
+        "title": "Naked Flesh",
+        "meta": "Published 2016 • Evang. Kesiena Esiri",
+        "description": "An unflinching look at desire, secrecy and the sanctification of the body — written for believers who want honesty more than they want appearances.",
+        "buyUrl": "https://kesienaesiri.org/books",
+        "image": "/assets/books/naked-flesh.jpg",
+        "alt": "Naked Flesh book cover by Kesiena Henry Esiri, Jr",
+        "visible": true
+      },
+      {
+        "id": "walk-into-a-fulfilled-life",
+        "title": "Walk Into a Fulfilled Life",
+        "meta": "Published 2012 • Evang. Kesiena Esiri",
+        "description": "A practical guide to purpose: discerning assignment, building character and finishing what heaven began in you.",
+        "buyUrl": "https://kesienaesiri.org/books",
+        "image": "/assets/books/walk-into-a-fulfilled-life.jpg",
+        "alt": "Walk Into a Fulfilled Life book cover by Kesiena Henry Esiri, Jr",
+        "visible": true
+      },
+      {
+        "id": "birthing-destiny",
+        "title": "Birthing Destiny",
+        "meta": "Published 2026 • Evang. Kesiena Esiri",
+        "description": "A wilderness mandate for every believer who knows they were born for more — discovering true identity and ordination in Christ beyond the noise of mediocrity and imitation.",
+        "buyUrl": "https://kesienaesiri.org/books",
+        "image": "/assets/books/birthing-destiny.jpg",
+        "alt": "Birthing Destiny book cover by Kesiena Henry Esiri, Jr",
+        "visible": true
+      },
+      {
+        "id": "the-fatherless-boy",
+        "title": "The Fatherless Boy",
+        "meta": "Published 2026 • Evang. Kesiena Esiri",
+        "description": "A theological, hard-hitting roadmap for sons and daughters carrying the ache of a missing father — leading them into healing, restoration and true manhood in Christ.",
+        "buyUrl": "https://kesienaesiri.org/books",
+        "image": "/assets/books/the-fatherless-boy.jpg",
+        "alt": "The Fatherless Boy book cover by Kesiena Henry Esiri, Jr",
+        "visible": true
+      },
+      {
+        "id": "chair-nue",
+        "title": "Chair Nue",
+        "meta": "Published 2016 • French Edition · Evang. Kesiena Esiri",
+        "description": "Un regard sans détour sur le désir, le secret et la sanctification du corps — écrit pour les croyants qui préfèrent l’honnêteté aux apparences.",
+        "buyUrl": "https://kesienaesiri.org/books",
+        "image": "/assets/books/naked-flesh-french.jpg",
+        "alt": "Chair Nue (French edition of Naked Flesh) book cover",
+        "visible": true
+      },
+      {
+        "id": "carne-desnuda",
+        "title": "Carne Desnuda",
+        "meta": "Published 2016 • Spanish Edition · Evang. Kesiena Esiri",
+        "description": "Una mirada sin rodeos al deseo, el secreto y la santificación del cuerpo — escrito para creyentes que prefieren la honestidad a las apariencias.",
+        "buyUrl": "https://kesienaesiri.org/books",
+        "image": "/assets/books/naked-flesh-spanish.jpg",
+        "alt": "Carne Desnuda (Spanish edition of Naked Flesh) book cover",
+        "visible": true
+      }
+    ],
+    "loopMorphSlides": [
+      {
+        "id": "get-involved",
+        "heading": "Get Involved",
+        "body": "Step into vibrant fellowship at Remnant Christian Network Warri. Join a Prayer Hub near you, enroll in Winepress School of Discipleship, and serve alongside believers committed to spiritual maturity and kingdom impact.",
+        "visible": true
+      },
+      {
+        "id": "get-scheduled",
+        "heading": "Get Scheduled",
+        "body": "Stay aligned with our weekly and seasonal gatherings — from Sunday Bible Study and Wednesday Territorial Warfare to 150 Days Night Prayers, 10 Hours of Prayers, Conclave, and Campus Invasions.",
+        "visible": true
+      },
+      {
+        "id": "get-blessed",
+        "heading": "Get Blessed",
+        "body": "Encounter the transforming power of the Gospel through live worship, sound apostolic teaching, and fervent prayer that revive spiritual passion and renew minds, families, communities, and generations.",
+        "visible": true
+      }
+    ],
+    "loopStages": [
+      {
+        "id": "follow",
+        "title": "Follow Jesus",
+        "color": "#3364a0",
+        "scripture": "Mark 8:34, Hebrews 12:1-2",
+        "description": "Mariners Church is a community of ordinary people from all walks of life, courageously trusting Jesus to do the extraordinary. Simply put, we’re trusting Him to do what we can’t—heal, transform, renew, forgive, provide, and sustain. We encourage you to check out one of our weekend services, where you’ll see the mission and values of Mariners on display. God is moving in our church community, awakening people to His love, and calling them to action. We’d love for you to be part of it!",
+        "ctaLabel": "Plan a Visit",
+        "ctaTo": "/visit/",
+        "photo": "/assets/loop/loop-home-21-2.jpg",
+        "photoPosition": "center top",
+        "icon": "/assets/home/home-14.png",
+        "visible": true
+      },
+      {
+        "id": "grow",
+        "title": "Grow Together",
+        "color": "#9ec73f",
+        "scripture": "Hebrews 10:24-25, 1 John 1:7",
+        "description": "We were never meant to walk through life alone. God designed us to grow in our faith alongside others—encouraging, challenging, and sharpening one another in authentic community. Through Rooted, Life Groups, and equipping courses, you can build lasting friendships centered on Jesus.",
+        "ctaLabel": "Join a Group",
+        "ctaTo": "/join-a-group/",
+        "photo": "/assets/loop/loop-home-14-2.jpg",
+        "photoPosition": "center top",
+        "icon": "/assets/home/home-15.png",
+        "visible": true
+      },
+      {
+        "id": "serve",
+        "title": "Serve One Another",
+        "color": "#39a1b1",
+        "scripture": "1 Peter 4:10, Galatians 6:10",
+        "description": "God has uniquely gifted every follower of Jesus to build up the church and love others well. Whether welcoming guests on the patio, investing in kids and students, leading a group, or praying with someone in need, serving turns faith into action.",
+        "ctaLabel": "Learn More",
+        "ctaTo": "/volunteer-at-mariners/",
+        "photo": "/assets/loop/loop-home-20-2.jpg",
+        "photoPosition": "right center",
+        "icon": "/assets/home/home-16.png",
+        "visible": true
+      },
+      {
+        "id": "change",
+        "title": "Change The World",
+        "color": "#e46c63",
+        "scripture": "Jeremiah 29:7, Isaiah 58:6-9, Acts 1:8",
+        "description": "As Jesus transforms us, He sends us out to seek the good of our cities and the nations. Through Local Outreach, Lighthouse Community Centers, Food Pantries, Global Faith Adventures, and church planting, we partner with God to bring hope where it is needed most.",
+        "ctaLabel": "Get Involved",
+        "ctaTo": "/about-outreach/",
+        "photo": "/assets/loop/loop-home-10-2.jpg",
+        "photoPosition": "center center",
+        "icon": "/assets/home/home-17.svg",
+        "visible": true
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "label": "Hero Banner & Pillars",
+      "description": "Full-bleed rotating worship hero with RAISE / RESTORE / REVIVE / RENEW pillars.",
+      "visible": true,
+      "heading": "Welcome to Remnant Christian Network Warri"
+    },
+    {
+      "id": "homePrograms",
+      "label": "Home Programs Carousel",
+      "description": "2-card swipable & expandable programs strip below the hero.",
+      "visible": true,
+      "heading": "Home Programs Carousel"
+    },
+    {
+      "id": "announcements",
+      "label": "Announcements Noticeboard",
+      "description": "Pinned church announcements and prayer alerts published from Website Admin.",
+      "visible": false,
+      "eyebrow": "RCN Warri Noticeboard",
+      "heading": "Latest Announcements",
+      "subheading": "Important updates, service times, and upcoming prayer alerts.",
+      "ctaLabel": "View All Events",
+      "ctaTo": "/events/"
+    },
+    {
+      "id": "giveBanner",
+      "label": "Give / Partnership Banner",
+      "description": "Desktop giving banner stacked above Upcoming Programs.",
+      "visible": true,
+      "heading": "Partner in God's Gracious Work — Give Now",
+      "ctaTo": "/give/"
+    },
+    {
+      "id": "upcomingPrograms",
+      "label": "Upcoming Programs Deck",
+      "description": "Sticky scroll-stacking cards featuring upcoming church convocations.",
+      "visible": true,
+      "eyebrow": "RCN Warri",
+      "heading": "UPCOMING PROGRAMS"
+    },
+    {
+      "id": "booksAvailable",
+      "label": "Books Available Showcase",
+      "description": "Scroll-linked horizontal showcase of books by Evang. Kesiena Esiri.",
+      "visible": true,
+      "heading": "Books Available",
+      "subheading": "By Evang. Kesiena Esiri · kesienaesiri.org/books"
+    },
+    {
+      "id": "transformationalLoop",
+      "label": "Transformational Loop Dial",
+      "description": "Interactive rotary dial with morphing headings and discipleship stages.",
+      "visible": true,
+      "heading": "Transformational Loop"
+    },
+    {
+      "id": "testimonies",
+      "label": "Our Testimonies",
+      "description": "Featured and secondary testimonies grid with video modal playback.",
+      "visible": true,
+      "heading": "Our Testimonies",
+      "ctaLabel": "Watch More Testimonies",
+      "ctaTo": "/testimonies/",
+      "secondaryLabel": "Watch Testimony"
+    },
+    {
+      "id": "postsFeed",
+      "label": "Latest Posts & Updates",
+      "description": "Editorial feed displaying published blog articles and prayer bulletins.",
+      "visible": false,
+      "eyebrow": "RCN Warri Journal",
+      "heading": "Latest Posts & Updates",
+      "subheading": "Apostolic teachings, outreach reports, and ministry news from Warri.",
+      "ctaLabel": "Read All Posts",
+      "ctaTo": "/posts/"
+    },
+    {
+      "id": "socialFeed",
+      "label": "Follow Us Social Collage",
+      "description": "Staggered Instagram & social media photo collage.",
+      "visible": true,
+      "heading": "Follow Us @rcnwarri",
+      "subheading": "Join the adventure, be part of our testimonies!"
+    }
+  ]
+}

@@ -1,0 +1,1571 @@
+/* ==========================================================================
+   RCN Warri Messages Page — Scoped Visual Fidelity Stylesheet
+   Source of truth: https://rcnwarri.org/messages/
+   All rules scoped to [data-page-namespace="messages"] so zero styles bleed
+   into other pages.
+   ========================================================================== */
+
+[data-page-namespace='messages'] {
+  --rcn-msg-font-body: 'Source Sans 3', 'Source Sans Pro', Arial, Helvetica, sans-serif;
+  --rcn-msg-font-heading: 'Montserrat', Arial, Helvetica, sans-serif;
+  --rcn-msg-font-serif: 'Crimson Text', Georgia, serif;
+
+  --rcn-msg-bg: #ffffff;
+  --rcn-msg-bg-alt: #fcfcfc;
+  --rcn-msg-text: #2b2b2b;
+  --rcn-msg-muted: #666666;
+  --rcn-msg-border: #eaeaea;
+  --rcn-msg-orange: #ef611a;
+  --rcn-msg-slate: #424555;
+  --rcn-msg-slate-deep: #323544;
+  --rcn-msg-coral: #d14f42;
+  --rcn-msg-coral-hover: #c11d15;
+  --rcn-msg-yrc-banner: #262626;
+  --rcn-msg-yrc-bar: #333333;
+  --rcn-msg-yrc-tab: #000000;
+
+  font-family: var(--rcn-msg-font-body);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 400;
+  color: var(--rcn-msg-text);
+  background-color: var(--rcn-msg-bg);
+  overflow-x: clip;
+}
+
+[data-page-namespace='messages'] *,
+[data-page-namespace='messages'] *::before,
+[data-page-namespace='messages'] *::after {
+  box-sizing: border-box;
+}
+
+[data-page-namespace='messages'] a {
+  text-decoration: none;
+  color: inherit;
+}
+
+[data-page-namespace='messages'] figure {
+  margin: 0;
+}
+
+[data-page-namespace='messages'] ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+[data-page-namespace='messages'] button {
+  font-family: inherit;
+}
+
+/* ==========================================================================
+   ROW 0 — HERO BANNER (#youtube-channel)
+   ========================================================================== */
+
+[data-page-namespace='messages'] .rcn-msg-hero {
+  position: relative;
+  width: 100%;
+  background-color: #161822;
+  background-position: top right;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  padding: 250px 20px 235px;
+  text-align: center;
+  color: #ffffff;
+  isolation: isolate;
+}
+
+[data-page-namespace='messages'] .rcn-msg-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(16, 20, 34, 0.44) 0%,
+    rgba(16, 20, 34, 0.28) 45%,
+    rgba(16, 20, 34, 0.52) 100%
+  );
+  z-index: -1;
+}
+
+[data-page-namespace='messages'] .rcn-msg-hero__inner {
+  max-width: 620px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+[data-page-namespace='messages'] .rcn-msg-hero__kicker {
+  font-family: var(--rcn-msg-font-serif);
+  font-size: 26px;
+  line-height: 1.3;
+  font-weight: 400;
+  font-style: italic;
+  color: #ffffff;
+  margin: 0 0 28px;
+  letter-spacing: 0.01em;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+[data-page-namespace='messages'] .rcn-msg-hero__title {
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 48px;
+  line-height: 56px;
+  font-weight: 700;
+  font-style: normal;
+  color: #ffffff;
+  margin: 0 0 26px;
+  letter-spacing: -0.01em;
+  text-shadow: 0 3px 18px rgba(0, 0, 0, 0.35);
+}
+
+[data-page-namespace='messages'] .rcn-msg-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 13px;
+  line-height: 46px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0 32px;
+  border-radius: 50px;
+  border: 2px solid #ffffff;
+  background-color: transparent;
+  color: #ffffff;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.24s ease, color 0.24s ease, border-color 0.24s ease, transform 0.2s ease;
+}
+
+[data-page-namespace='messages'] .rcn-msg-pill-btn:hover,
+[data-page-namespace='messages'] .rcn-msg-pill-btn:focus-visible {
+  background-color: #ffffff;
+  color: #1f273f;
+  border-color: #ffffff;
+}
+
+[data-page-namespace='messages'] .rcn-msg-pill-btn--mixlr {
+  font-weight: 500;
+}
+
+[data-page-namespace='messages'] .rcn-msg-pill-btn--mixlr:hover,
+[data-page-namespace='messages'] .rcn-msg-pill-btn--mixlr:focus-visible {
+  background-color: #ffffff;
+  color: #262626;
+  border-color: #ffffff;
+}
+
+[data-page-namespace='messages'] .rcn-msg-pill-btn--contact {
+  border-color: #f7f7f7;
+  color: #ffffff;
+  background-color: transparent;
+}
+
+[data-page-namespace='messages'] .rcn-msg-pill-btn--contact:hover,
+[data-page-namespace='messages'] .rcn-msg-pill-btn--contact:focus-visible {
+  background-color: var(--rcn-msg-coral-hover);
+  border-color: var(--rcn-msg-coral-hover);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   ROW 1 — AUDIO MESSAGES & MIXLR SLATE BAND (#audio-messages)
+   ========================================================================== */
+
+[data-page-namespace='messages'] .rcn-msg-audio-band {
+  width: 100%;
+  background-color: var(--rcn-msg-slate);
+  color: #ffffff;
+  scroll-margin-top: 84px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-mixlr-row {
+  max-width: 1180px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 66px 40px 44px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 28px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-mixlr-row__heading {
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  text-align: left;
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-hub {
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  background: linear-gradient(180deg, rgba(20, 22, 32, 0.22) 0%, rgba(16, 18, 28, 0.34) 100%);
+  scroll-margin-top: 84px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-anchor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  scroll-margin-top: 84px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-hub__inner {
+  max-width: 1148px;
+  width: 100%;
+  padding: 40px 24px 68px;
+  margin: 0 auto;
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-hub__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-hub__copy {
+  min-width: 0;
+  flex: 1 1 360px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-hub__kicker {
+  display: block;
+  font-family: var(--rcn-msg-font-serif);
+  font-size: 20px;
+  line-height: 1.25;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.84);
+  margin-bottom: 6px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-hub__title {
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 26px;
+  line-height: 34px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-hub__desc {
+  margin: 8px 0 0;
+  max-width: 580px;
+  font-size: 15px;
+  line-height: 22px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Primary Audio Messages <-> Video Messages Switchable Toggle */
+[data-page-namespace='messages'] .rcn-msg-mode-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255, 255, 255, 0.24);
+  background-color: rgba(12, 15, 24, 0.44);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+[data-page-namespace='messages'] .rcn-msg-mode-tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 22px;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.84);
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.22s ease;
+}
+
+[data-page-namespace='messages'] .rcn-msg-mode-tab:hover {
+  color: #ffffff;
+}
+
+[data-page-namespace='messages'] .rcn-msg-mode-tab.is-active {
+  color: #191c26;
+}
+
+[data-page-namespace='messages'] .rcn-msg-mode-tab__pill {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+  z-index: 0;
+}
+
+[data-page-namespace='messages'] .rcn-msg-mode-tab__content {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-mode-tab svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+[data-page-namespace='messages'] .rcn-msg-mode-tab.is-active svg {
+  color: var(--rcn-msg-orange);
+}
+
+/* Audio Mode 2-Column Split: Left Spotify/Telegram Toggle + Right Preview */
+[data-page-namespace='messages'] .rcn-msg-audio-split {
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 14px;
+  background: rgba(16, 19, 29, 0.48);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-sidebar__label {
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.56);
+  padding: 2px 6px 0;
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-platform-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 13px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(255, 255, 255, 0.9);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease, transform 0.2s ease, box-shadow 0.22s ease;
+}
+
+[data-page-namespace='messages'] .rcn-msg-platform-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+}
+
+[data-page-namespace='messages'] .rcn-msg-platform-btn.is-active {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: #191c26;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.24);
+}
+
+[data-page-namespace='messages'] .rcn-msg-platform-btn__icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.22s ease, color 0.22s ease;
+}
+
+[data-page-namespace='messages'] .rcn-msg-platform-btn__icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-platform-btn--spotify .rcn-msg-platform-btn__icon {
+  background-color: rgba(29, 185, 84, 0.18);
+  color: #29d666;
+}
+
+[data-page-namespace='messages'] .rcn-msg-platform-btn--spotify.is-active .rcn-msg-platform-btn__icon {
+  background-color: #1db954;
+  color: #ffffff;
+}
+
+[data-page-namespace='messages'] .rcn-msg-platform-btn--telegram .rcn-msg-platform-btn__icon {
+  background-color: rgba(42, 171, 238, 0.18);
+  color: #5cc8ff;
+}
+
+[data-page-namespace='messages'] .rcn-msg-platform-btn--telegram.is-active .rcn-msg-platform-btn__icon {
+  background-color: #2aabee;
+  color: #ffffff;
+}
+
+[data-page-namespace='messages'] .rcn-msg-platform-btn__text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+
+[data-page-namespace='messages'] .rcn-msg-platform-btn__name {
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.25;
+}
+
+[data-page-namespace='messages'] .rcn-msg-platform-btn__sub {
+  font-size: 12px;
+  line-height: 1.35;
+  color: rgba(255, 255, 255, 0.64);
+  margin-top: 2px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-platform-btn.is-active .rcn-msg-platform-btn__sub {
+  color: #555c70;
+}
+
+[data-page-namespace='messages'] .rcn-msg-platform-btn__arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.42;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+[data-page-namespace='messages'] .rcn-msg-platform-btn:hover .rcn-msg-platform-btn__arrow,
+[data-page-namespace='messages'] .rcn-msg-platform-btn.is-active .rcn-msg-platform-btn__arrow {
+  opacity: 1;
+  transform: translateX(2px);
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-sidebar__footer {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-sidebar__footer p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 19px;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-sidebar__ext {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+  padding-bottom: 2px;
+  transition: border-color 0.2s ease, opacity 0.2s ease;
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-sidebar__ext:hover {
+  border-color: #ffffff;
+  opacity: 0.9;
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-preview {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Video Messages Elevated Card Container inside Unified Hub */
+[data-page-namespace='messages'] .rcn-msg-video-panel {
+  width: 100%;
+  border-radius: 16px;
+  background-color: var(--rcn-msg-bg);
+  color: var(--rcn-msg-text);
+  padding: 26px;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+[data-page-namespace='messages'] .rcn-msg-video-panel .yrc-banner {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+[data-page-namespace='messages'] .rcn-msg-video-panel .rcn-msg-more-wrap {
+  margin-top: 32px;
+}
+
+/* Spotify Embed Container */
+[data-page-namespace='messages'] .rcn-msg-spotify-panel {
+  width: 100%;
+}
+
+[data-page-namespace='messages'] .rcn-msg-spotify-frame {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #1f222e;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.24);
+}
+
+[data-page-namespace='messages'] .rcn-msg-spotify-frame iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-footnote {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-footnote a {
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+  padding-bottom: 2px;
+  transition: border-color 0.2s ease, opacity 0.2s ease;
+}
+
+[data-page-namespace='messages'] .rcn-msg-audio-footnote a:hover {
+  border-color: #ffffff;
+  opacity: 0.9;
+}
+
+/* Telegram Audio Card */
+[data-page-namespace='messages'] .rcn-msg-telegram-panel {
+  height: 100%;
+  border-radius: 14px;
+  background-color: #262936;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 28px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(230px, 0.85fr);
+  gap: 24px;
+  align-items: center;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.24);
+}
+
+[data-page-namespace='messages'] .rcn-msg-telegram-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 14px;
+  border-radius: 50px;
+  background-color: rgba(42, 171, 238, 0.16);
+  border: 1px solid rgba(42, 171, 238, 0.42);
+  color: #7cd4ff;
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  margin-bottom: 14px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-telegram-badge svg {
+  width: 15px;
+  height: 15px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-telegram-title {
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 10px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-telegram-desc {
+  margin: 0 0 20px;
+  font-size: 15px;
+  line-height: 23px;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+[data-page-namespace='messages'] .rcn-msg-telegram-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 16px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-telegram-list li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 14px;
+  line-height: 20px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+[data-page-namespace='messages'] .rcn-msg-telegram-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #ef611a;
+}
+
+[data-page-namespace='messages'] .rcn-msg-telegram-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+[data-page-namespace='messages'] .rcn-msg-telegram-channel-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-telegram-icon-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #2aabee;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+[data-page-namespace='messages'] .rcn-msg-telegram-icon-circle svg {
+  width: 22px;
+  height: 22px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-telegram-channel-name {
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.3;
+}
+
+[data-page-namespace='messages'] .rcn-msg-telegram-channel-url {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+[data-page-namespace='messages'] .rcn-msg-telegram-actions .rcn-msg-pill-btn {
+  width: 100%;
+  line-height: 42px;
+  font-size: 12px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-pill-btn--telegram-primary {
+  background-color: #2aabee;
+  border-color: #2aabee;
+  color: #ffffff;
+}
+
+[data-page-namespace='messages'] .rcn-msg-pill-btn--telegram-primary:hover {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: #1f273f;
+}
+
+/* ==========================================================================
+   ROW 2 — MESSAGES GALLERY (#latest-messages, #video-messages, #sermon-series)
+   Exact CMSMasters 980px boxed container + YourChannel YouTube widget clone
+   ========================================================================== */
+
+[data-page-namespace='messages'] .rcn-msg-gallery-section {
+  width: 100%;
+  background-color: var(--rcn-msg-bg);
+  padding: 105px 0 105px;
+  scroll-margin-top: 84px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-container {
+  max-width: 980px;
+  width: 100%;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+[data-page-namespace='messages'] .rcn-msg-section-title {
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 38px;
+  line-height: 46px;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--rcn-msg-orange);
+  text-align: center;
+  margin: 0 0 46px;
+}
+
+/* YourChannel Shell */
+[data-page-namespace='messages'] .yrc-shell {
+  width: 100%;
+  font-family: var(--rcn-msg-font-body);
+  font-size: 16px;
+  line-height: 1.4;
+  color: var(--rcn-msg-text);
+}
+
+/* YourChannel Dark Banner (#262626, 150px height) */
+[data-page-namespace='messages'] .yrc-banner {
+  width: 100%;
+  min-height: 150px;
+  background-color: var(--rcn-msg-yrc-banner);
+  color: #ffffff;
+  padding: 0 25px 14px 15px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  position: relative;
+}
+
+[data-page-namespace='messages'] .yrc-name {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+[data-page-namespace='messages'] .yrc-name__avatar-link {
+  display: block;
+  width: 88px;
+  height: 88px;
+  overflow: hidden;
+  background-color: #161616;
+}
+
+[data-page-namespace='messages'] .yrc-name__avatar {
+  display: block;
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+}
+
+[data-page-namespace='messages'] .yrc-name__title {
+  display: block;
+  margin-top: 12px;
+  font-family: var(--rcn-msg-font-body);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+[data-page-namespace='messages'] .yrc-name__title:hover {
+  text-decoration: underline;
+}
+
+[data-page-namespace='messages'] .yrc-stats {
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  color: #ffffff;
+}
+
+[data-page-namespace='messages'] .yrc-stat-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  line-height: 24px;
+  font-weight: 400;
+  color: #ffffff;
+}
+
+[data-page-namespace='messages'] .yrc-stat-item svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+/* YourChannel Menu Tabs (Videos | Playlists) */
+[data-page-namespace='messages'] .yrc-menu {
+  margin: 12px 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+[data-page-namespace='messages'] .yrc-menu-items {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+[data-page-namespace='messages'] .yrc-menu-item {
+  appearance: none;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  padding: 5px 8px 6px;
+  font-family: var(--rcn-msg-font-body);
+  font-size: 16px;
+  line-height: 1.35;
+  font-weight: 400;
+  color: var(--rcn-msg-yrc-tab);
+  cursor: pointer;
+  transition: border-color 0.2s ease, opacity 0.2s ease;
+}
+
+[data-page-namespace='messages'] .yrc-menu-item:hover {
+  opacity: 0.75;
+}
+
+[data-page-namespace='messages'] .yrc-menu-item.yrc-active {
+  border-bottom-color: var(--rcn-msg-yrc-tab);
+  font-weight: 600;
+}
+
+/* Clean unobtrusive search box on right of menu row */
+[data-page-namespace='messages'] .yrc-filter-box {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+[data-page-namespace='messages'] .yrc-filter-input {
+  width: 220px;
+  max-width: 100%;
+  padding: 6px 30px 6px 10px;
+  border: 1px solid #dddddd;
+  border-radius: 3px;
+  background-color: #ffffff;
+  color: #2b2b2b;
+  font-family: var(--rcn-msg-font-body);
+  font-size: 13px;
+  line-height: 18px;
+  transition: border-color 0.2s ease;
+}
+
+[data-page-namespace='messages'] .yrc-filter-input:focus {
+  outline: none;
+  border-color: #333333;
+}
+
+[data-page-namespace='messages'] .yrc-filter-clear {
+  position: absolute;
+  right: 6px;
+  border: none;
+  background: transparent;
+  color: #666666;
+  font-size: 16px;
+  line-height: 1;
+  padding: 2px 4px;
+  cursor: pointer;
+}
+
+/* YourChannel 3-column Video & Playlist Grid */
+[data-page-namespace='messages'] .yrc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 8px;
+  row-gap: 16px;
+}
+
+[data-page-namespace='messages'] .yrc-item {
+  position: relative;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  text-align: left;
+  transition: opacity 0.22s ease;
+}
+
+[data-page-namespace='messages'] .yrc-item.yrc-playing {
+  opacity: 0.35;
+}
+
+[data-page-namespace='messages'] .yrc-thumb {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background-color: #161616;
+  transition: transform 300ms ease;
+}
+
+[data-page-namespace='messages'] .yrc-item:hover .yrc-thumb,
+[data-page-namespace='messages'] .yrc-item:focus-within .yrc-thumb {
+  transform: scale(0.95);
+}
+
+[data-page-namespace='messages'] .yrc-thumb-btn {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+[data-page-namespace='messages'] .yrc-thumb-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+[data-page-namespace='messages'] .yrc-thumb-play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.18);
+  opacity: 0;
+  transition: opacity 0.22s ease;
+  pointer-events: none;
+}
+
+[data-page-namespace='messages'] .yrc-item:hover .yrc-thumb-play,
+[data-page-namespace='messages'] .yrc-item:focus-within .yrc-thumb-play,
+[data-page-namespace='messages'] .yrc-item.yrc-playing .yrc-thumb-play {
+  opacity: 1;
+}
+
+[data-page-namespace='messages'] .yrc-thumb-play svg {
+  width: 48px;
+  height: 48px;
+  color: #ffffff;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.55));
+}
+
+[data-page-namespace='messages'] .yrc-item-meta {
+  padding-top: 6px;
+  text-align: left;
+}
+
+[data-page-namespace='messages'] .yrc-item-title-btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-family: var(--rcn-msg-font-body);
+  font-size: 15px;
+  line-height: 1.3;
+  font-weight: 400;
+  color: var(--rcn-msg-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+[data-page-namespace='messages'] .yrc-item-title-btn:hover {
+  color: var(--rcn-msg-orange);
+}
+
+[data-page-namespace='messages'] .yrc-item-sub {
+  display: block;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--rcn-msg-muted);
+  margin-top: 2px;
+}
+
+/* Inline Row-Inserted YouTube Player (.yrc-player) */
+[data-page-namespace='messages'] .yrc-player {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  background-color: #000000;
+  margin: 4px 0 8px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
+}
+
+[data-page-namespace='messages'] .yrc-player-bar {
+  background-color: var(--rcn-msg-yrc-bar);
+  color: #ffffff;
+  padding: 8px 10px 8px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+[data-page-namespace='messages'] .yrc-player-bar__title {
+  flex: 1 1 auto;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+[data-page-namespace='messages'] .yrc-player-bar__actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+[data-page-namespace='messages'] .yrc-player-bar__ext {
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.85);
+  padding: 3px 8px;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+[data-page-namespace='messages'] .yrc-player-bar__ext:hover {
+  background-color: #ffffff;
+  color: #262626;
+}
+
+[data-page-namespace='messages'] .yrc-close-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: none;
+  background-color: #ffffff;
+  color: #333333;
+  font-size: 18px;
+  line-height: 1;
+  font-weight: 700;
+  cursor: pointer;
+  opacity: 0.9;
+  transition: opacity 0.2s ease;
+}
+
+[data-page-namespace='messages'] .yrc-close-btn:hover {
+  opacity: 1;
+}
+
+[data-page-namespace='messages'] .yrc-player-video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #000000;
+}
+
+[data-page-namespace='messages'] .yrc-player-video iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+[data-page-namespace='messages'] .fis-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4;
+  width: 36px;
+  height: 54px;
+  border: none;
+  background-color: rgba(0, 0, 0, 0.56);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0.72;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+[data-page-namespace='messages'] .fis-arrow:hover {
+  opacity: 1;
+  background-color: rgba(0, 0, 0, 0.85);
+}
+
+[data-page-namespace='messages'] .fis-prev {
+  left: 0;
+}
+
+[data-page-namespace='messages'] .fis-next {
+  right: 0;
+}
+
+/* Playlist Drill-Down Bar & View */
+[data-page-namespace='messages'] .yrc-playlist-drilldown {
+  width: 100%;
+}
+
+[data-page-namespace='messages'] .yrc-playlist-bar {
+  background-color: var(--rcn-msg-yrc-bar);
+  color: #ffffff;
+  padding: 10px 10px 10px 14px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+[data-page-namespace='messages'] .yrc-playlist-bar__info {
+  min-width: 0;
+  text-align: left;
+}
+
+[data-page-namespace='messages'] .yrc-playlist-bar__title {
+  display: block;
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+[data-page-namespace='messages'] .yrc-playlist-bar__meta {
+  display: block;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.75);
+  margin-top: 2px;
+}
+
+[data-page-namespace='messages'] .yrc-playlist-desc {
+  margin: 0 0 14px;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--rcn-msg-muted);
+  text-align: left;
+}
+
+[data-page-namespace='messages'] .yrc-playlist-videos-heading {
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--rcn-msg-muted);
+  margin: 18px 0 10px;
+  text-align: left;
+}
+
+/* Load More Bar (#333 bg, #fff text — exact YourChannel style) */
+[data-page-namespace='messages'] .yrc-load-more-button {
+  width: 100%;
+  margin-top: 14px;
+  padding: 10px 16px;
+  border: none;
+  background-color: var(--rcn-msg-yrc-bar);
+  color: #ffffff;
+  font-family: var(--rcn-msg-font-body);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 400;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+[data-page-namespace='messages'] .yrc-load-more-button:hover {
+  background-color: #1f1f1f;
+}
+
+[data-page-namespace='messages'] .yrc-load-more-button__hint {
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+[data-page-namespace='messages'] .yrc-empty-state {
+  padding: 40px 20px;
+  text-align: center;
+  border: 1px dashed #dddddd;
+  color: var(--rcn-msg-muted);
+}
+
+/* Bottom "MORE MESSAGES" Pill CTA */
+[data-page-namespace='messages'] .rcn-msg-more-wrap {
+  margin-top: 42px;
+  text-align: center;
+}
+
+[data-page-namespace='messages'] .rcn-msg-more-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 13px;
+  line-height: 46px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0 34px;
+  border-radius: 50px;
+  border: 2px solid var(--rcn-msg-border);
+  background-color: #ffffff;
+  color: var(--rcn-msg-orange);
+  transition: background-color 0.24s ease, color 0.24s ease, border-color 0.24s ease;
+}
+
+[data-page-namespace='messages'] .rcn-msg-more-btn:hover,
+[data-page-namespace='messages'] .rcn-msg-more-btn:focus-visible {
+  background-color: var(--rcn-msg-orange);
+  border-color: var(--rcn-msg-orange);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   ROW 3 — LET'S STAY IN TOUCH CORAL CTA BAR (#d14f42)
+   ========================================================================== */
+
+[data-page-namespace='messages'] .rcn-msg-contact-bar {
+  width: 100%;
+  background-color: var(--rcn-msg-coral);
+  color: #ffffff;
+  padding: 48px 20px;
+}
+
+[data-page-namespace='messages'] .rcn-msg-contact-bar__inner {
+  max-width: 980px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+[data-page-namespace='messages'] .rcn-msg-contact-bar__title {
+  font-family: var(--rcn-msg-font-heading);
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+}
+
+/* ==========================================================================
+   DARK THEME COMPATIBILITY
+   ========================================================================== */
+
+[data-theme='dark'] [data-page-namespace='messages'] {
+  --rcn-msg-bg: #11131a;
+  --rcn-msg-bg-alt: #181b24;
+  --rcn-msg-text: #f0f2f7;
+  --rcn-msg-muted: #a4acb9;
+  --rcn-msg-border: rgba(255, 255, 255, 0.16);
+  --rcn-msg-slate: #1d2130;
+  --rcn-msg-yrc-tab: #f0f2f7;
+}
+
+[data-theme='dark'] [data-page-namespace='messages'] .yrc-filter-input {
+  background-color: #1a1e29;
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #f0f2f7;
+}
+
+[data-theme='dark'] [data-page-namespace='messages'] .rcn-msg-more-btn {
+  background-color: transparent;
+  color: #ff874d;
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+[data-theme='dark'] [data-page-namespace='messages'] .rcn-msg-more-btn:hover {
+  background-color: var(--rcn-msg-orange);
+  border-color: var(--rcn-msg-orange);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  [data-page-namespace='messages'] .rcn-msg-hero {
+    background-attachment: scroll;
+    background-position: center top;
+    padding: 190px 20px 150px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-hero__title {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-mixlr-row {
+    padding: 48px 24px 36px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-audio-split {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-telegram-panel {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  [data-page-namespace='messages'] .rcn-msg-hero {
+    padding: 150px 18px 104px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-hero__kicker {
+    font-size: 22px;
+    margin-bottom: 18px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-hero__title {
+    font-size: 32px;
+    line-height: 40px;
+    margin-bottom: 24px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-mixlr-row {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    padding: 40px 20px 32px;
+    gap: 20px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-mixlr-row__heading {
+    text-align: center;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-audio-hub__inner {
+    padding: 30px 16px 48px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-audio-hub__header {
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 22px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-mode-switch {
+    width: 100%;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-mode-tab {
+    flex: 1;
+    padding: 10px 14px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-audio-split {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-audio-sidebar {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-audio-sidebar__label,
+  [data-page-namespace='messages'] .rcn-msg-audio-sidebar__footer,
+  [data-page-namespace='messages'] .rcn-msg-platform-btn__arrow {
+    display: none;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-audio-rail {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-platform-btn {
+    padding: 10px 12px;
+    gap: 10px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-platform-btn__icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-video-panel {
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-telegram-panel {
+    grid-template-columns: 1fr;
+    padding: 22px 18px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-telegram-list {
+    grid-template-columns: 1fr;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-gallery-section {
+    padding: 68px 0 74px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-section-title {
+    font-size: 30px;
+    line-height: 38px;
+    margin-bottom: 32px;
+  }
+
+  [data-page-namespace='messages'] .yrc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 10px;
+    row-gap: 18px;
+  }
+
+  [data-page-namespace='messages'] .yrc-filter-box {
+    width: 100%;
+  }
+
+  [data-page-namespace='messages'] .yrc-filter-input {
+    width: 100%;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-contact-bar {
+    padding: 40px 18px 56px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-contact-bar__inner {
+    flex-direction: column;
+    text-align: center;
+    padding: 0;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-contact-bar__title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+
+@media (max-width: 520px) {
+  [data-page-namespace='messages'] .yrc-grid {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 20px;
+  }
+
+  [data-page-namespace='messages'] .yrc-banner {
+    min-height: 136px;
+    padding: 0 14px 14px 12px;
+  }
+
+  [data-page-namespace='messages'] .yrc-name__avatar-link,
+  [data-page-namespace='messages'] .yrc-name__avatar {
+    width: 72px;
+    height: 72px;
+  }
+
+  [data-page-namespace='messages'] .yrc-name__title {
+    font-size: 14px;
+    line-height: 19px;
+    margin-top: 10px;
+  }
+
+  [data-page-namespace='messages'] .yrc-stat-item {
+    font-size: 13px;
+    gap: 6px;
+  }
+
+  [data-page-namespace='messages'] .yrc-stat-item svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-mode-tab {
+    font-size: 11px;
+    padding: 10px 10px;
+  }
+
+  [data-page-namespace='messages'] .rcn-msg-platform-btn__sub {
+    display: none;
+  }
+
+  [data-page-namespace='messages'] .yrc-player-bar__ext {
+    display: none;
+  }
+}

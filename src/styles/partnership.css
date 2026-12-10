@@ -1,0 +1,551 @@
+/* ==========================================================================
+   RCN Warri Partnership Page — Faithful clone of https://rcnwarri.org/partnership/
+   Strictly scoped under [data-page-namespace="partnership"]
+   ========================================================================== */
+
+[data-page-namespace="partnership"] {
+  --rks-orange: #ef611a;
+  --rks-coral: #d14f42;
+  --rks-blue: #3676c8;
+  --rks-blue-hover: #3f51b5;
+  --rks-surface: #ffffff;
+  --rks-alt: #fcfcfc;
+  --rks-text: #2b2b2b;
+  --rks-muted: #666c75;
+  --rks-border: #eaeaea;
+  --rks-wp-border: #cccccc;
+  --rks-input-bg: #ffffff;
+  --rks-font-display: 'Montserrat', 'Source Sans 3', sans-serif;
+  --rks-font-serif: 'Crimson Text', Georgia, serif;
+  --rks-font-sans: 'Source Sans 3', 'Open Sans', Helvetica, Arial, sans-serif;
+
+  background-color: var(--rks-surface);
+  color: var(--rks-text);
+  font-family: var(--rks-font-sans);
+}
+
+[data-theme="dark"] [data-page-namespace="partnership"] {
+  --rks-surface: #0e1116;
+  --rks-alt: #151a22;
+  --rks-text: #e6ebf2;
+  --rks-muted: #9aa5b5;
+  --rks-border: #262e3a;
+  --rks-wp-border: #333c4a;
+  --rks-input-bg: #161b22;
+}
+
+/* 1. Hero Banner (.headline_outer) */
+[data-page-namespace="partnership"] .rks-hero {
+  position: relative;
+  min-height: 460px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 130px 24px 64px;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+[data-page-namespace="partnership"] .rks-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(16, 16, 20, 0.36) 0%, rgba(16, 16, 20, 0.5) 100%);
+  pointer-events: none;
+}
+
+[data-page-namespace="partnership"] .rks-hero__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+[data-page-namespace="partnership"] .rks-hero h1 {
+  font-family: var(--rks-font-display);
+  font-size: 42px;
+  line-height: 48px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 28px;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.4);
+}
+
+[data-page-namespace="partnership"] .rks-breadcrumb {
+  font-family: var(--rks-font-serif);
+  font-size: 16px;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.94);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+[data-page-namespace="partnership"] .rks-breadcrumb a {
+  color: #ffffff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+[data-page-namespace="partnership"] .rks-breadcrumb a:hover {
+  border-bottom-color: #ffffff;
+}
+
+/* 2. Boxed 980px 2-Column Layout (.cmsmasters_2313 -> two_third / one_third) */
+[data-page-namespace="partnership"] .rks-main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 56px 20px 96px;
+}
+
+[data-page-namespace="partnership"] .rks-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 34px;
+  align-items: start;
+}
+
+/* Left Column Typography & Sections */
+[data-page-namespace="partnership"] .rks-section {
+  scroll-margin-top: 96px;
+  margin-bottom: 28px;
+}
+
+[data-page-namespace="partnership"] .rks-h2 {
+  font-family: var(--rks-font-display);
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 700;
+  color: var(--rks-orange);
+  margin: 0 0 20px;
+}
+
+[data-page-namespace="partnership"] .rks-body-p {
+  font-family: var(--rks-font-sans);
+  font-size: 15px;
+  line-height: 24px;
+  color: var(--rks-text);
+  margin: 0 0 18px;
+}
+
+[data-page-namespace="partnership"] .rks-list {
+  margin: 0 0 22px;
+  padding-left: 22px;
+  font-size: 15px;
+  line-height: 24px;
+  color: var(--rks-text);
+}
+
+[data-page-namespace="partnership"] .rks-list li {
+  margin-bottom: 6px;
+}
+
+/* Mission & Vision Table (.cmsmasters_table) */
+[data-page-namespace="partnership"] .rks-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 26px 0 30px;
+  border: 1px solid var(--rks-border);
+  font-size: 15px;
+  line-height: 22px;
+}
+
+[data-page-namespace="partnership"] .rks-table thead th {
+  background: var(--rks-coral);
+  border: 1px solid var(--rks-coral);
+  color: #ffffff;
+  font-family: var(--rks-font-sans);
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+  padding: 15px 24px;
+}
+
+[data-page-namespace="partnership"] .rks-table tbody td {
+  padding: 15px 24px;
+  border: 1px solid var(--rks-border);
+  vertical-align: top;
+  background: var(--rks-surface);
+  color: var(--rks-text);
+}
+
+[data-page-namespace="partnership"] .rks-table tbody tr:nth-child(even) td {
+  background: var(--rks-alt);
+}
+
+/* Offline Payment + Receipt Table */
+[data-page-namespace="partnership"] .rks-offline-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 32px;
+  border: 1px solid var(--rks-border);
+}
+
+[data-page-namespace="partnership"] .rks-offline-table__header {
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--rks-border);
+  background: var(--rks-surface);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--rks-text);
+}
+
+[data-page-namespace="partnership"] .rks-offline-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+}
+
+[data-page-namespace="partnership"] .rks-offline-col {
+  padding: 24px;
+  background: var(--rks-alt);
+}
+
+[data-page-namespace="partnership"] .rks-offline-col--receipt {
+  border-left: 1px solid var(--rks-border);
+  background: var(--rks-surface);
+}
+
+[data-page-namespace="partnership"] .rks-offline-block {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--rks-text);
+  margin: 0 0 16px;
+}
+
+[data-page-namespace="partnership"] .rks-offline-accounts {
+  list-style: none;
+  margin: 12px 0 18px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+[data-page-namespace="partnership"] .rks-offline-account-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 14px;
+}
+
+[data-page-namespace="partnership"] .rks-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid var(--rks-wp-border);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--rks-muted);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+[data-page-namespace="partnership"] .rks-copy-btn:hover {
+  border-color: var(--rks-orange);
+  color: var(--rks-orange);
+}
+
+/* Right Column: Partner Commitment Form & Paystack Make Payment */
+[data-page-namespace="partnership"] .rks-sidebar-section {
+  scroll-margin-top: 96px;
+}
+
+[data-page-namespace="partnership"] .rks-h3 {
+  font-family: var(--rks-font-display);
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 700;
+  color: var(--rks-orange);
+  margin: 0 0 10px;
+}
+
+[data-page-namespace="partnership"] .rks-form-desc {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--rks-text);
+  margin: 0 0 22px;
+}
+
+/* WPForms Styling (Commitment Form & Receipt Form) */
+[data-page-namespace="partnership"] .rks-wpform {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+[data-page-namespace="partnership"] .rks-wpfield label {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--rks-text);
+  margin-bottom: 6px;
+  line-height: 1.35;
+}
+
+[data-page-namespace="partnership"] .rks-req {
+  color: var(--rks-coral);
+  margin-left: 2px;
+}
+
+[data-page-namespace="partnership"] .rks-name-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+[data-page-namespace="partnership"] .rks-sublabel {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--rks-muted);
+  margin-top: 4px;
+}
+
+[data-page-namespace="partnership"] .rks-wpfield input[type="text"],
+[data-page-namespace="partnership"] .rks-wpfield input[type="email"],
+[data-page-namespace="partnership"] .rks-wpfield input[type="tel"],
+[data-page-namespace="partnership"] .rks-wpfield input[type="number"],
+[data-page-namespace="partnership"] .rks-wpfield input[type="date"],
+[data-page-namespace="partnership"] .rks-wpfield select,
+[data-page-namespace="partnership"] .rks-wpfield textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--rks-wp-border);
+  border-radius: 2px;
+  background: var(--rks-input-bg);
+  color: var(--rks-text);
+  font-family: var(--rks-font-sans);
+  font-size: 14.5px;
+  padding: 6px 10px;
+  outline: none;
+}
+
+[data-page-namespace="partnership"] .rks-wpfield input[type="text"],
+[data-page-namespace="partnership"] .rks-wpfield input[type="email"],
+[data-page-namespace="partnership"] .rks-wpfield input[type="tel"],
+[data-page-namespace="partnership"] .rks-wpfield input[type="number"],
+[data-page-namespace="partnership"] .rks-wpfield input[type="date"],
+[data-page-namespace="partnership"] .rks-wpfield select {
+  height: 38px;
+}
+
+[data-page-namespace="partnership"] .rks-wpfield textarea {
+  min-height: 104px;
+  resize: vertical;
+}
+
+[data-page-namespace="partnership"] .rks-phone-row {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 8px;
+}
+
+[data-page-namespace="partnership"] .rks-check-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+
+[data-page-namespace="partnership"] .rks-check-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+[data-page-namespace="partnership"] .rks-check-label {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 7px;
+  font-weight: 400 !important;
+  font-size: 14.5px !important;
+  margin-bottom: 0 !important;
+  cursor: pointer;
+}
+
+[data-page-namespace="partnership"] .rks-wp-submit {
+  align-self: center;
+  background: #eeeeee;
+  border: 1px solid #dddddd;
+  color: #333333;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+[data-page-namespace="partnership"] .rks-wp-submit:hover {
+  background: #dddddd;
+}
+
+[data-theme="dark"] [data-page-namespace="partnership"] .rks-wp-submit {
+  background: #252c38;
+  border-color: #384252;
+  color: #eef1f5;
+}
+
+[data-page-namespace="partnership"] .rks-divider {
+  border: 0;
+  border-top: 1px solid var(--rks-border);
+  margin: 28px 0 24px;
+}
+
+/* Paystack Make Payment Form in Right Column */
+[data-page-namespace="partnership"] .rks-paystack-h1 {
+  font-family: var(--rks-font-display);
+  font-size: 36px;
+  line-height: 42px;
+  font-weight: 700;
+  color: var(--rks-orange);
+  margin: 0 0 20px;
+}
+
+[data-page-namespace="partnership"] .rks-paystack-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+[data-page-namespace="partnership"] .rks-paystack-field label {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--rks-text);
+  margin-bottom: 6px;
+}
+
+[data-page-namespace="partnership"] .rks-paystack-field input {
+  width: 100%;
+  height: 38px;
+  box-sizing: border-box;
+  border: 1px solid var(--rks-wp-border);
+  border-radius: 2px;
+  background: var(--rks-input-bg);
+  color: var(--rks-text);
+  font-size: 14px;
+  padding: 0 10px;
+  outline: none;
+}
+
+[data-page-namespace="partnership"] .rks-paystack-field input:focus {
+  border-color: var(--rks-blue);
+}
+
+[data-page-namespace="partnership"] .rks-compulsory-note {
+  font-family: var(--rks-font-serif);
+  font-size: 14px;
+  font-style: italic;
+  color: var(--rks-muted);
+  margin: -4px 0 0;
+}
+
+[data-page-namespace="partnership"] .rks-paystack-logos {
+  width: 100%;
+  max-width: 290px;
+  height: auto;
+  display: block;
+}
+
+[data-theme="dark"] [data-page-namespace="partnership"] .rks-paystack-logos {
+  background: #ffffff;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+[data-page-namespace="partnership"] .rks-paystack-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+[data-page-namespace="partnership"] .rks-paystack-btn {
+  height: 46px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 3px;
+  font-family: var(--rks-font-sans);
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+[data-page-namespace="partnership"] .rks-paystack-btn--primary {
+  background: var(--rks-blue);
+}
+
+[data-page-namespace="partnership"] .rks-paystack-btn--primary:hover {
+  background: var(--rks-blue-hover);
+}
+
+[data-page-namespace="partnership"] .rks-paystack-btn--secondary {
+  background: var(--rks-blue);
+  opacity: 0.55;
+}
+
+[data-page-namespace="partnership"] .rks-paystack-btn--secondary:hover {
+  opacity: 0.8;
+}
+
+[data-page-namespace="partnership"] .rks-feedback {
+  padding: 12px 14px;
+  border-left: 4px solid #2e8540;
+  background: rgba(46, 133, 64, 0.08);
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--rks-text);
+}
+
+[data-page-namespace="partnership"] .rks-feedback--error {
+  border-left-color: var(--rks-coral);
+  background: rgba(209, 79, 66, 0.08);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  [data-page-namespace="partnership"] .rks-columns {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+}
+
+@media (max-width: 680px) {
+  [data-page-namespace="partnership"] .rks-hero {
+    min-height: 280px;
+    padding: 100px 18px 44px;
+  }
+
+  [data-page-namespace="partnership"] .rks-hero h1 {
+    font-size: 28px;
+    line-height: 34px;
+  }
+
+  [data-page-namespace="partnership"] .rks-table thead th,
+  [data-page-namespace="partnership"] .rks-table tbody td {
+    padding: 12px 14px;
+    font-size: 14px;
+  }
+
+  [data-page-namespace="partnership"] .rks-offline-grid {
+    grid-template-columns: 1fr;
+  }
+
+  [data-page-namespace="partnership"] .rks-offline-col--receipt {
+    border-left: 0;
+    border-top: 1px solid var(--rks-border);
+  }
+}
