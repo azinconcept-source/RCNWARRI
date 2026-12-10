@@ -1,6 +1,6 @@
-# Mariners Church Website Reconstruction
+# RCN Warri New Ofiicial Website
 
-A high-fidelity, locally runnable, fully editable React + TypeScript + Vite reconstruction of [marinerschurch.org](https://www.marinerschurch.org/).
+A high-fidelity, locally runnable, fully editable React + TypeScript + Vite construction of [rcn warri ](https://www.rcnwarri.org/).
 
 ## Quick Start
 
